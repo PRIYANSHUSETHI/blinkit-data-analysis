@@ -10,20 +10,20 @@ visualize trends.
 
 ## 📌 Project Overview
 
-The project aims to:\
-- Clean and preprocess the Blinkit dataset.\
-- Perform descriptive statistical analysis.\
-- Explore key factors influencing **sales and ratings**.\
+The project aims to:
+- Clean and preprocess the Blinkit dataset.
+- Perform descriptive statistical analysis.
+- Explore key factors influencing **sales and ratings**.
 - Visualize sales trends across different product and outlet categories.
 
 ------------------------------------------------------------------------
 
 ## 🛠️ Tech Stack & Libraries
 
--   **Python** (Data Analysis & Visualization)\
--   **Pandas** (Data manipulation)\
--   **NumPy** (Numerical computations)\
--   **Matplotlib** (Visualization)\
+-   **Python** (Data Analysis & Visualization)
+-   **Pandas** (Data manipulation)
+-   **NumPy** (Numerical computations)
+-   **Matplotlib** (Visualization)
 -   **Seaborn** (Statistical visualization)
 
 ------------------------------------------------------------------------
@@ -33,12 +33,12 @@ The project aims to:\
 The dataset used is **`blinkit_data.csv`**, which includes the following
 important columns:
 
--   **Item Fat Content**: Low Fat / Regular (corrected for consistency)\
--   **Item Type**: Type/category of item sold\
--   **Sales**: Total sales per item\
--   **Rating**: Average customer rating\
--   **Outlet Location Type**: Tier/location of outlet\
--   **Outlet Establishment Year**: Year the outlet was set up\
+-   **Item Fat Content**: Low Fat / Regular (corrected for consistency)
+-   **Item Type**: Type/category of item sold
+-   **Sales**: Total sales per item
+-   **Rating**: Average customer rating
+-   **Outlet Location Type**: Tier/location of outlet
+-   **Outlet Establishment Year**: Year the outlet was set up
 -   **Outlet Size**: Size of outlet (Small / Medium / High)
 
 ------------------------------------------------------------------------
@@ -53,18 +53,18 @@ important columns:
 
 ### 2. **Descriptive Statistics**
 
--   **Total Sales**\
--   **Average Sales**\
--   **Number of Items Sold**\
+-   **Total Sales**
+-   **Average Sales**
+-   **Number of Items Sold**
 -   **Average Rating**
 
 ### 3. **Exploratory Data Analysis & Visualizations**
 
-✔ **Sales by Item Fat Content** (Pie Chart)\
-✔ **Sales by Item Type** (Bar Chart with labels)\
-✔ **Fat Content by Outlet** (Grouped Bar Chart)\
-✔ **Sales by Establishment Year** (Line Plot with data points)\
-✔ **Sales by Outlet Size** (Pie Chart)\
+✔ **Sales by Item Fat Content** (Pie Chart)
+✔ **Sales by Item Type** (Bar Chart with labels)
+✔ **Fat Content by Outlet** (Grouped Bar Chart)
+✔ **Sales by Establishment Year** (Line Plot with data points)
+✔ **Sales by Outlet Size** (Pie Chart)
 ✔ **Sales by Outlet Location** (Bar Plot with Seaborn)
 
 ------------------------------------------------------------------------
@@ -127,15 +127,3 @@ important columns:
 -   Improve **data preprocessing & handling of missing values**.
 
 ------------------------------------------------------------------------
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome!\
-Feel free to fork this repo and submit a pull request.
-
-------------------------------------------------------------------------
-
-## 📜 License
-
-This project is licensed under the **MIT License** -- free to use and
-modify.
